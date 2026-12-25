@@ -3,8 +3,7 @@
 **Course:** GMT 352 — Geographical Information Systems  
 **Institution:** Hacettepe University, Department of Geomatics Engineering  
 **Instructor:** Dr. Berk Anbaroğlu  
-**Student:** Sinan Boztaş (2230674017)  
-**Repository:** [https://github.com/SinanBoztas/GIS](https://github.com/SinanBoztas/GIS)
+**Student:** Sinan Boztaş (2230674017)
 
 ---
 
@@ -17,7 +16,7 @@ The system supports:
 
 ## Repository Structure
 ```text
-├── README.md
+├── readme.md
 ├── database_schema.sql        # PostGIS schema (6 tables, constraints, GiST spatial indexes)
 ├── core_data_script.sql       # Automated generation of 200+ records per core table
 ├── sql_queries.sql            # 5 analytical spatial SQL queries supporting stakeholder use-cases
